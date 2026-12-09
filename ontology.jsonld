@@ -586,22 +586,40 @@
     "@id" : "https://gpo.ontology.link/GPO_670f5aea_fc4e_4464_a978_f3edbd8ad8d4"
   } ]
 }, {
+  "@id" : "http://purl.org/dc/terms/bibliographicCitation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/ontology/bibo/doi",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "https://gpo.ontology.link",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/abstract" : [ {
     "@language" : "en",
     "@value" : "Ontology to model processes"
   } ],
-  "http://purl.org/dc/terms/creator" : [ {
+  "http://purl.org/dc/terms/bibliographicCitation" : [ {
     "@language" : "en",
-    "@value" : "Simon Stier <simon.stier@isc.fraunhofer.de>"
+    "@value" : "Stier, S. (2023). General Process Ontology (GPO) (Version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.7799527"
+  } ],
+  "http://purl.org/dc/terms/creator" : [ {
+    "@id" : "https://orcid.org/0000-0003-0410-3616"
   } ],
   "http://purl.org/dc/terms/license" : [ {
+    "@id" : "https://creativecommons.org/licenses/by/4.0/"
+  } ],
+  "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
-    "@value" : "https://creativecommons.org/licenses/by/4.0/legalcode"
+    "@value" : "General Process Ontology (GPO)"
+  } ],
+  "http://purl.org/ontology/bibo/doi" : [ {
+    "@value" : "10.5281/zenodo.7799527"
   } ],
   "http://www.w3.org/2002/07/owl#imports" : [ {
     "@id" : "https://w3id.org/emmo/1.0.0-beta7"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionInfo" : [ {
+    "@value" : "0.2.0"
   } ]
 }, {
   "@id" : "https://gpo.ontology.link/GPO_01cd2578_8730_4ac9_a555_9112728ea939",
@@ -2778,6 +2796,11 @@
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Truck"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0000-0003-0410-3616",
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Simon Stier"
   } ]
 }, {
   "@id" : "https://w3id.org/emmo#EMMO_057e7d57_aff0_49de_911a_8861d85cef40",

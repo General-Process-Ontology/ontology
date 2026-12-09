@@ -5,6 +5,7 @@
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:bibo="http://purl.org/ontology/bibo/"
      xmlns:emmo="https://w3id.org/emmo#"
      xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
@@ -13,9 +14,39 @@
     <owl:Ontology rdf:about="https://gpo.ontology.link">
         <owl:imports rdf:resource="https://w3id.org/emmo/1.0.0-beta7"/>
         <terms:abstract xml:lang="en">Ontology to model processes</terms:abstract>
-        <terms:creator xml:lang="en">Simon Stier &lt;simon.stier@isc.fraunhofer.de&gt;</terms:creator>
-        <terms:license xml:lang="en">https://creativecommons.org/licenses/by/4.0/legalcode</terms:license>
+        <terms:bibliographicCitation xml:lang="en">Stier, S. (2023). General Process Ontology (GPO) (Version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.7799527</terms:bibliographicCitation>
+        <terms:creator rdf:resource="https://orcid.org/0000-0003-0410-3616"/>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:title xml:lang="en">General Process Ontology (GPO)</terms:title>
+        <bibo:doi>10.5281/zenodo.7799527</bibo:doi>
+        <owl:versionInfo>0.2.0</owl:versionInfo>
     </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.org/dc/terms/bibliographicCitation -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/bibliographicCitation"/>
+    
+
+
+    <!-- http://purl.org/ontology/bibo/doi -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/ontology/bibo/doi"/>
     
 
 
@@ -2494,6 +2525,21 @@
 
 
     <owl:Class rdf:about="https://w3id.org/emmo#EMMO_ec7464a9_d99d_45f8_965b_4e9230ea8356"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description rdf:about="https://orcid.org/0000-0003-0410-3616">
+        <rdfs:label>Simon Stier</rdfs:label>
+    </rdf:Description>
 </rdf:RDF>
 
 

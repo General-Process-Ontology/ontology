@@ -3,7 +3,8 @@
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
 <..\index-en.html> a prov:Entity;
-	 prov:wasAttributedTo :agent0;
+	 dc:title "General Process Ontology (GPO)";
+	 prov:wasAttributedTo <https://orcid.org/0000-0003-0410-3616>;
+	 dc:creator <https://orcid.org/0000-0003-0410-3616>;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
 .
-:agent0 a prov:Agent; foaf:name "Simon Stier <simon.stier@isc.fraunhofer.de>".
