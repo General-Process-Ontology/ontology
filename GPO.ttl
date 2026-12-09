@@ -13,12 +13,12 @@
 <https://gpo.ontology.link> rdf:type owl:Ontology ;
                              owl:imports <https://w3id.org/emmo/1.0.0-beta7> ;
                              terms:title "General Process Ontology (GPO)"@en ;
-                             owl:versionInfo "0.2.0" ;
+                             owl:versionInfo "0.3.0" ;
                              terms:abstract "Ontology to model processes"@en ;
                              terms:creator <https://orcid.org/0000-0003-0410-3616> ;
                              terms:license <https://creativecommons.org/licenses/by/4.0/> ;
-                             terms:bibliographicCitation "Stier, S. (2023). General Process Ontology (GPO) (Version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.7799527"@en ;
-                             bibo:doi "10.5281/zenodo.7799527" .
+                             terms:bibliographicCitation "Stier, S. (2026). General Process Ontology (GPO) (Version 0.3.0). Zenodo. https://doi.org/10.5281/zenodo.7799526"@en ;
+                             bibo:doi "10.5281/zenodo.7799526" .
 
 <https://orcid.org/0000-0003-0410-3616> rdfs:label "Simon Stier" .
 
