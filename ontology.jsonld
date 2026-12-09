@@ -600,7 +600,7 @@
   } ],
   "http://purl.org/dc/terms/bibliographicCitation" : [ {
     "@language" : "en",
-    "@value" : "Stier, S. (2023). General Process Ontology (GPO) (Version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.7799527"
+    "@value" : "Stier, S. (2026). General Process Ontology (GPO) (Version 0.3.0). Zenodo. https://doi.org/10.5281/zenodo.7799526"
   } ],
   "http://purl.org/dc/terms/creator" : [ {
     "@id" : "https://orcid.org/0000-0003-0410-3616"
@@ -613,13 +613,13 @@
     "@value" : "General Process Ontology (GPO)"
   } ],
   "http://purl.org/ontology/bibo/doi" : [ {
-    "@value" : "10.5281/zenodo.7799527"
+    "@value" : "10.5281/zenodo.7799526"
   } ],
   "http://www.w3.org/2002/07/owl#imports" : [ {
     "@id" : "https://w3id.org/emmo/1.0.0-beta7"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.2.0"
+    "@value" : "0.3.0"
   } ]
 }, {
   "@id" : "https://gpo.ontology.link/GPO_01cd2578_8730_4ac9_a555_9112728ea939",

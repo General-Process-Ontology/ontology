@@ -14,12 +14,12 @@
     <owl:Ontology rdf:about="https://gpo.ontology.link">
         <owl:imports rdf:resource="https://w3id.org/emmo/1.0.0-beta7"/>
         <terms:abstract xml:lang="en">Ontology to model processes</terms:abstract>
-        <terms:bibliographicCitation xml:lang="en">Stier, S. (2023). General Process Ontology (GPO) (Version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.7799527</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="en">Stier, S. (2026). General Process Ontology (GPO) (Version 0.3.0). Zenodo. https://doi.org/10.5281/zenodo.7799526</terms:bibliographicCitation>
         <terms:creator rdf:resource="https://orcid.org/0000-0003-0410-3616"/>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <terms:title xml:lang="en">General Process Ontology (GPO)</terms:title>
-        <bibo:doi>10.5281/zenodo.7799527</bibo:doi>
-        <owl:versionInfo>0.2.0</owl:versionInfo>
+        <bibo:doi>10.5281/zenodo.7799526</bibo:doi>
+        <owl:versionInfo>0.3.0</owl:versionInfo>
     </owl:Ontology>
     
 

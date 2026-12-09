@@ -1,12 +1,12 @@
 <https://gpo.ontology.link> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <https://gpo.ontology.link> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/emmo/1.0.0-beta7> .
 <https://gpo.ontology.link> <http://purl.org/dc/terms/abstract> "Ontology to model processes"@en .
-<https://gpo.ontology.link> <http://purl.org/dc/terms/bibliographicCitation> "Stier, S. (2023). General Process Ontology (GPO) (Version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.7799527"@en .
+<https://gpo.ontology.link> <http://purl.org/dc/terms/bibliographicCitation> "Stier, S. (2026). General Process Ontology (GPO) (Version 0.3.0). Zenodo. https://doi.org/10.5281/zenodo.7799526"@en .
 <https://gpo.ontology.link> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0003-0410-3616> .
 <https://gpo.ontology.link> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
 <https://gpo.ontology.link> <http://purl.org/dc/terms/title> "General Process Ontology (GPO)"@en .
-<https://gpo.ontology.link> <http://purl.org/ontology/bibo/doi> "10.5281/zenodo.7799527" .
-<https://gpo.ontology.link> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.0" .
+<https://gpo.ontology.link> <http://purl.org/ontology/bibo/doi> "10.5281/zenodo.7799526" .
+<https://gpo.ontology.link> <http://www.w3.org/2002/07/owl#versionInfo> "0.3.0" .
 # 
 # 
 # #################################################################

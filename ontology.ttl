@@ -9,12 +9,12 @@
 <https://gpo.ontology.link> rdf:type owl:Ontology ;
                              owl:imports <https://w3id.org/emmo/1.0.0-beta7> ;
                              <http://purl.org/dc/terms/abstract> "Ontology to model processes"@en ;
-                             <http://purl.org/dc/terms/bibliographicCitation> "Stier, S. (2023). General Process Ontology (GPO) (Version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.7799527"@en ;
+                             <http://purl.org/dc/terms/bibliographicCitation> "Stier, S. (2026). General Process Ontology (GPO) (Version 0.3.0). Zenodo. https://doi.org/10.5281/zenodo.7799526"@en ;
                              <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0003-0410-3616> ;
                              <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
                              <http://purl.org/dc/terms/title> "General Process Ontology (GPO)"@en ;
-                             <http://purl.org/ontology/bibo/doi> "10.5281/zenodo.7799527" ;
-                             owl:versionInfo "0.2.0" .
+                             <http://purl.org/ontology/bibo/doi> "10.5281/zenodo.7799526" ;
+                             owl:versionInfo "0.3.0" .
 
 #################################################################
 #    Annotation properties
